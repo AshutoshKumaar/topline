@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="12" fill="#0A111F"/>
+  <!-- Geometric T structure -->
+  <path d="M12 16H52V24H36V48H28V24H12V16Z" fill="#FF6B00"/>
+  <path d="M20 20H44V22H20V20Z" fill="#FFFFFF" fill-opacity="0.8"/>
+  <circle cx="32" cy="48" r="3" fill="#FF6B00"/>
+</svg>
